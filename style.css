@@ -1,0 +1,35 @@
+.upper{
+    background-color: lightsteelblue;
+    border: 1px solid black;
+    color: black;
+    padding: 4px;
+}
+.lower {
+    background-color: lightsteelblue;
+    border: 1px solid black;
+    color: black;
+    padding: 4px;
+    
+}
+.copy {
+    background-color: lightsteelblue;
+    border: 1px solid black;
+    color: black;
+    padding: 4px;
+}
+.preview {
+    background-color: lightsteelblue;
+    border: 1px solid black;
+    color: black;
+    padding: 4px;
+}
+.h3 {
+    color: red;
+}
+.p {
+    color: green;
+}
+.txt {
+    background-color: lightgreen;
+        border: 2px solid black;
+}
